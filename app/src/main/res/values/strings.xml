@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">KnightWave</string>
+    <string name="widget_desc">Плеер KnightWave: обложка, название и кнопки управления</string>
+</resources>
